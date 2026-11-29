@@ -1,10 +1,6 @@
 === MockGenie ===
 Contributors: Mahbub
-<<<<<<< HEAD
 Donate link: https://www.progressivebyte.com/
-=======
-Donate link: https://techwithmahbub.com/
->>>>>>> check
 Tags: AI, images, generator, WordPress, media
 Requires at least: 6.0
 Tested up to: 6.8
@@ -21,19 +17,11 @@ MockGenie allows you to generate and edit images directly within your WordPress 
 Simply go to your media library and use AI-powered tools to create images without leaving WordPress.
 
 **Features:**
-<<<<<<< HEAD
 * Generate AI images from text prompts
 * Edit generated images
 * Seamless integration with Media Library
 * User API keys and usage tracking
 * Admin dashboard for settings and user management
-=======
-* Generate AI images from prompts
-* Edit generated images
-* Integrates directly into Media Library
-* User API keys and usage tracking
-* Admin dashboard for settings and users
->>>>>>> check
 
 == Installation ==
 
@@ -45,11 +33,7 @@ Simply go to your media library and use AI-powered tools to create images withou
 
 = Can I use this plugin for free? =
 
-<<<<<<< HEAD
 Yes, but an API key is required, and usage limits apply as configured by the admin.
-=======
-Yes, but the API key and usage limits apply as configured by the admin.
->>>>>>> check
 
 = Where do I generate images? =
 
